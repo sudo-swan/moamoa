@@ -1,6 +1,8 @@
 # 💰 모아모아 - 가계부 웹 애플리케이션
 
-> KB IT's Your life 7기 29회차 5팀
+> KB IT's Your Life 7기 29회차 5팀 · 2026.04.07 ~ 04.15
+
+![메인 캘린더](./docs/screenshots/dashboard.png)
 
 ---
 
@@ -153,9 +155,6 @@ npm run dev
 ---
 
 ## 📸 화면 스크린샷
-
-### 메인 캘린더
-![메인 캘린더](./docs/screenshots/dashboard.png)
 
 ### 거래 내역
 ![거래 내역](./docs/screenshots/history.png)
